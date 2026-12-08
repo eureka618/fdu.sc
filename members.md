@@ -47,6 +47,13 @@ members:
     role: 队长
     github: AkiraSalvare
     photo: https://github.com/AkiraSalvare.png?size=400
+  - name: 王一贝
+    en: Wang Yibei
+    cohort: 2025
+    major: 软件工程
+    focus: [LLM Systems, AI Agent]
+    github: eureka618
+    photo: https://github.com/eureka618.png?size=400
 ---
 
 <MembersPage />
